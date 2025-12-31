@@ -1,0 +1,17 @@
+
+carpeta donde estamos
+C:\Users\kevin_0zgau7k\.ssh
+
+abrimos la terminal en la ubicacion
+ssh-keygen -t ed25519 -C "kevinyukielcoronaramos@gmail.com"
+*id_rsa*
+enter 
+enter
+
+ Abre PowerShell como ADMINISTRADOR
+Get-Service -Name ssh-agent | Set-Service -StartupType Manual
+Start-Service ssh-agent
+
+
+Verifica que esté activo
+Get-Service ssh-agent
